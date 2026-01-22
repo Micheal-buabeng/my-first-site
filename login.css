@@ -1,0 +1,265 @@
+body {
+    background-image: linear-gradient(to right, rgb(182, 6, 6), rgb(11, 11, 148));
+}
+
+.logo {
+    width: 25%
+}
+
+.top-region {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-right: 20%;
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+}
+
+.middle-box {
+    display: flex;
+    flex-direction: row;
+    padding-left: 5%;
+    padding-top: 6%;
+}
+
+.Ghana-logo {
+    padding-right: 15%;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+}
+
+.agency {
+    font-size: 7rem;
+    color: rgb(6, 211, 211);
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 3%;
+
+}
+
+.logo-box {
+    display: flex;
+    flex-direction: row;
+    width: 50%;
+
+
+}
+
+.login-title {
+    display: flex;
+    flex-direction: row;
+    width: 80%;
+    justify-content: space-around;
+}
+
+a {
+    font-size: 4rem;
+    color: white;
+    font-weight: bold;
+    font-family: sans-serif;
+    text-decoration: none;
+
+}
+
+h1 {
+    font-size: 8rem;
+    margin-left: 30%;
+    margin-top: 5%;
+    color: aqua;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+
+.lable {
+    font-size: 4rem;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+input {
+    height: 150px;
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+form {
+    background-color: rgba(245, 245, 245, 0.309);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 50%;
+    padding: 6%;
+    margin-top: 5%;
+    margin-left: 10%;
+    border-radius: 20px;
+}
+
+button {
+    width: 30%;
+    margin-left: 30%;
+    height: 150px;
+    font-size: 4rem;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 20px;
+    margin-top: 10px;
+    background-image: linear-gradient(to right, rgb(170, 10, 10), rgb(8, 8, 106));
+    color: aqua;
+    font-weight: bold;
+}
+
+/* =========================
+   MEDIA QUERIES FOR LOGIN PAGE
+   ========================= */
+
+/* Small phones (max-width: 480px) */
+@media (max-width: 480px) {
+
+    /* Header links stack */
+    .top-region {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .top-region a {
+        font-size: 1.2rem;
+        margin: 5px 0;
+    }
+
+    /* Middle box & logo scaling */
+    .middle-box {
+        flex-direction: column;
+        align-items: center;
+        padding-left: 0;
+        padding-top: 20px;
+    }
+
+    .logo-box {
+        width: 90%;
+        justify-content: center;
+    }
+
+    .logo {
+        width: 50%;
+        max-width: 150px;
+        margin: 0 auto;
+    }
+
+    .agency {
+        font-size: 2rem;
+        text-align: center;
+        padding: 5px 0;
+    }
+
+    /* Login title scaling */
+    .login-title {
+        flex-direction: column;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .login-title h1 {
+        font-size: 2rem;
+        margin: 0 auto;
+    }
+
+    .Ghana-logo img {
+        width: 40%;
+        max-width: 100px;
+        margin: 10px auto;
+    }
+
+    /* Form scaling */
+    form {
+        width: 95%;
+        margin: 20px auto;
+        padding: 10px;
+    }
+
+    .box {
+        margin-bottom: 10px;
+    }
+
+    .lable {
+        font-size: 1.2rem;
+    }
+
+    input {
+        width: 100%;
+        font-size: 1rem;
+        padding: 10px;
+    }
+
+    button {
+        width: 100%;
+        font-size: 1.2rem;
+        height: auto;
+        padding: 10px;
+        margin-left: 0;
+    }
+}
+
+/* Medium phones / small tablets (max-width: 768px) */
+@media (max-width: 768px) {
+    .top-region a {
+        font-size: 1.5rem;
+        margin: 5px 10px;
+    }
+
+    .middle-box {
+        flex-direction: column;
+        align-items: center;
+        padding-left: 2%;
+        padding-top: 20px;
+    }
+
+    .logo {
+        width: 60%;
+        max-width: 200px;
+    }
+
+    .agency {
+        font-size: 3rem;
+        text-align: center;
+    }
+
+    .login-title h1 {
+        font-size: 2.5rem;
+    }
+
+    .Ghana-logo img {
+        width: 50%;
+        max-width: 150px;
+    }
+
+    form {
+        width: 80%;
+        padding: 15px;
+    }
+
+    .lable {
+        font-size: 2rem;
+    }
+
+    input {
+        font-size: 2rem;
+        height: 80px;
+    }
+
+    button {
+        font-size: 2rem;
+        height: 80px;
+    }
+}

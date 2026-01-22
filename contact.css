@@ -1,0 +1,514 @@
+body {
+    background-color: rgb(226, 150, 9);
+}
+
+.hero {
+    background: url(firecar.png);
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding-top: 60%;
+    padding-left: 5%;
+    font-size: 4rem;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+
+}
+
+.box-para {
+    margin-bottom: 5%;
+}
+
+.hero-1 {
+    display: flex;
+    flex-direction: row;
+    margin-top: 10%;
+}
+
+.top-region {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    padding: 1%;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    background-color: rgba(251, 168, 16, 0.962);
+    z-index: 10;
+
+}
+
+.link-box {
+    width: 200px;
+    padding: 20pz;
+}
+
+
+
+
+.title {
+    color: beige;
+    font-size: 10rem;
+    display: flex;
+    justify-content: center;
+    margin-top: 10%;
+}
+
+h1 {
+    color: black;
+    font-size: 6rem;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.details {
+    background-color: orange;
+    padding-right: 20%;
+    padding-left: 5%;
+    border-radius: 30px;
+}
+
+.para {
+    color: white;
+    font-size: 6rem;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 170px;
+    text-shadow: 50px, 50px, 50px, 50px;
+}
+
+p {
+    color: rgb(9, 9, 104);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+
+}
+
+.left-box {
+    background-color: rgba(255, 166, 0, 0.509);
+    padding: 5%;
+    border-radius: 70px;
+
+
+}
+
+.right-box {
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(0, 0, 255, 0.553);
+    border-radius: 70px;
+
+
+}
+
+.right-box-para {
+    color: aqua;
+    margin-right: 10%;
+
+
+}
+
+.right-box-top {
+    background-color: rgba(12, 12, 178, 0.366);
+    padding-left: 20%;
+    padding-bottom: 10%;
+    border-radius: 70px;
+}
+
+.right-box-down {
+    padding-left: 5%;
+
+}
+
+.box-image {
+    width: 40%;
+    display: flex;
+    transform: translate(10%, -40%);
+    border-radius: 50%;
+    z-index: 0;
+
+
+}
+
+.box-image-2 {
+    width: 30%;
+    border-radius: 60%;
+}
+
+
+.contact-box {
+    background-color: rgba(255, 68, 0, 0.585);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 100%;
+    border-radius: 20px;
+
+
+
+}
+
+
+
+.btn {
+    width: 1750px;
+    padding-right: 80px;
+    font-size: 4rem;
+    margin-left: 30px;
+    height: 150px;
+    background-color: rgba(6, 6, 157, 0.678);
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+
+
+
+}
+
+.region {
+    width: 40%;
+    height: 120px;
+    font-size: 3rem;
+}
+
+.data {
+    width: 38%;
+    height: 80px;
+    font-size: 3rem;
+}
+
+
+.locate {
+    display: flex;
+    flex-direction: column;
+}
+
+
+input {
+    width: 1700px;
+    padding: 30px;
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.middle-para {
+    color: beige;
+
+}
+
+.input {
+    margin: 30px;
+}
+
+.input-1 {
+    margin: 30px;
+    padding-bottom: 120px;
+}
+
+
+a {
+    color: black;
+    font-family: arial;
+    font-weight: bold;
+    color: rgb(249, 249, 242);
+    font-size: 5rem;
+    text-decoration: none;
+    width: 600px;
+    display: flex;
+    flex-direction: row;
+
+}
+
+a:hover {
+    text-decoration: underline;
+    font-size: 6rem;
+}
+
+
+.icon {
+    width: 70px;
+    margin-top: 50px;
+    border-radius: 50%;
+}
+
+
+
+
+
+.image {
+
+    border-right: 10px solid rgba(0, 0, 0, 0.446);
+    padding-right: 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 30%;
+
+}
+
+.image-2 {
+    border-radius: 50%;
+}
+
+
+/* =========================
+   GLOBAL STYLES
+   ========================= */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(226, 150, 9);
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* =========================
+   HEADER / TOP REGION
+   ========================= */
+.top-region {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(251, 168, 16, 0.96);
+    padding: 10px 0;
+    z-index: 10;
+    flex-wrap: wrap;
+}
+
+.top-region a {
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(249, 249, 242);
+    font-size: 1.2rem;
+    padding: 10px 15px;
+    text-align: center;
+    flex: 1;
+    min-width: 80px;
+}
+
+.top-region a:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+/* =========================
+   HERO SECTION
+   ========================= */
+.hero {
+    background: url(firecar.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 10px 50px;
+    text-align: center;
+}
+
+.hero .title {
+    color: beige;
+    font-size: 3rem;
+    margin: 0 0 10px;
+}
+
+.hero .para {
+    color: white;
+    font-size: 1.2rem;
+    margin: 0 0 20px;
+}
+
+/* =========================
+   CONTACT BOX
+   ========================= */
+.contact-box {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 20px;
+    margin: 20px 0;
+    background-color: rgba(255, 68, 0, 0.585);
+    border-radius: 20px;
+}
+
+.contact-box>div {
+    flex: 1 1 300px;
+    margin: 10px;
+}
+
+/* FORMS */
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    background-color: rgba(6, 6, 157, 0.678);
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* =========================
+   HERO-1 / LOCATION SECTION
+   ========================= */
+.hero-1 {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.left-box,
+.right-box {
+    flex: 1 1 300px;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.left-box {
+    background-color: rgba(255, 166, 0, 0.509);
+}
+
+.right-box {
+    background-color: rgba(0, 0, 255, 0.553);
+    color: white;
+}
+
+/* BOX IMAGES */
+.box-image {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+/* BOX TEXT */
+.box-para h1 {
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+.right-box-para {
+    font-size: 1rem;
+}
+
+/* =========================
+   MEDIA QUERIES
+   ========================= */
+
+/* Small phones (max-width: 480px) */
+@media (max-width: 480px) {
+
+    .top-region {
+        flex-direction: column;
+    }
+
+    .top-region a {
+        font-size: 1rem;
+        padding: 10px;
+    }
+
+    .hero .title {
+        font-size: 2rem;
+    }
+
+    .hero .para {
+        font-size: 1rem;
+    }
+
+    .contact-box {
+        flex-direction: column;
+    }
+
+    input,
+    textarea,
+    .btn {
+        font-size: 0.9rem;
+        padding: 8px;
+    }
+
+    .hero-1 {
+        flex-direction: column;
+    }
+
+    .left-box,
+    .right-box {
+        width: 100%;
+        margin: 5px 0;
+        padding: 10px;
+    }
+
+    .box-image {
+        max-width: 200px;
+    }
+
+    .box-para h1,
+    .right-box-para {
+        font-size: 0.9rem;
+    }
+}
+
+/* Medium phones / tablets (481px - 768px) */
+@media (max-width: 768px) {
+
+    .hero .title {
+        font-size: 2.5rem;
+    }
+
+    .hero .para {
+        font-size: 1.1rem;
+    }
+
+    .top-region a {
+        font-size: 1.1rem;
+    }
+
+    .contact-box>div,
+    .hero-1>div {
+        flex: 1 1 45%;
+    }
+
+    .box-image {
+        max-width: 250px;
+    }
+
+    .box-para h1,
+    .right-box-para {
+        font-size: 1rem;
+    }
+}
